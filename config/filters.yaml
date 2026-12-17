@@ -1,0 +1,29 @@
+# Edit these to match what you want. All matching is case-insensitive.
+include_keywords:        # job must contain at least one (empty = allow all)
+  - software engineer
+  - sde
+  - developer
+  - backend
+  - python
+  - full stack
+  - machine learning
+exclude_keywords:        # reject if any appear in the title
+  - senior
+  - staff
+  - principal
+  - manager
+  - director
+locations:               # job location must contain one (empty = anywhere)
+  - india
+  - bengaluru
+  - bangalore
+  - hyderabad
+  - pune
+  - chennai
+  - kochi
+  - trivandrum
+  - remote
+exclude_companies: []
+max_age_days: null        # ignore jobs older than this (if the date is known)
+max_experience_years: null  # heuristic: reject if text asks for more years than this
+search_description: false  # true = keywords also searched in the full description

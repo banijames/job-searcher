@@ -1,0 +1,8 @@
+# Each entry is a company's board slug on that ATS, e.g.
+#   https://boards.greenhouse.io/<token>   or   https://jobs.lever.co/<token>
+# These are EXAMPLES: open the URL in a browser to verify a slug before relying on it.
+greenhouse:
+  - {token: dunnhumby, name: dunnhumby}
+  - {token: scopely, name: scopely}
+lever:
+  - {token: meesho, name: Meesho}
